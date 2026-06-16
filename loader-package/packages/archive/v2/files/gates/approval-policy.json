@@ -1,0 +1,10 @@
+{
+  "version": "v2",
+  "required_fields": [
+    "approver",
+    "reason",
+    "scope"
+  ],
+  "g0_g1_without_complete_approval": "block",
+  "l3_learning_not_downgraded_by_g3_docs": true
+}

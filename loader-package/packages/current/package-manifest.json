@@ -1,0 +1,241 @@
+{
+  "manifest_version": 1,
+  "package": "PathRelay",
+  "version": "0.1.0",
+  "compat": {
+    "breaking": false,
+    "migration_required": false,
+    "min_loader": "0.1.0"
+  },
+  "entry_points": [
+    "AI_AGENT_GUIDE.md",
+    "AGENTS.md",
+    "CLAUDE.md",
+    "HARNESS_INDEX.md",
+    "PROJECT_STATE.md"
+  ],
+  "files": [
+    {
+      "path": ".trellis/tasks/harness-bootstrap/prd.md",
+      "sha256": "b2b6fba4704b51ad687385d18c434b9aa92f71c3b9e3466683f5ba7fc2087eda",
+      "preserve_on_uninstall": false,
+      "role": "state"
+    },
+    {
+      "path": ".trellis/tasks/harness-bootstrap/task.json",
+      "sha256": "d9c1d3f90f6eb5346a7eb1e2d11fe0c0167472c0051f95851da809ea502b3ee2",
+      "preserve_on_uninstall": false,
+      "role": "state"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "ec2bbe195714bfda1d0a91add4b07f7acf8457f4df1d45507a7f1c6ef148809c",
+      "preserve_on_uninstall": false,
+      "role": "entry"
+    },
+    {
+      "path": "AI_AGENT_GUIDE.md",
+      "sha256": "1c9c5097678b6d5329f5e6a010cf069d05083d414c9db0b3a38c9699aa637548",
+      "preserve_on_uninstall": false,
+      "role": "entry"
+    },
+    {
+      "path": "CLAUDE.md",
+      "sha256": "8e6849200890da2c8517283ab0ae1f8a5f6fb384a9a0295cddc8fa0767f7eddb",
+      "preserve_on_uninstall": false,
+      "role": "entry"
+    },
+    {
+      "path": "HARNESS_INDEX.md",
+      "sha256": "2166fe1a03360286ed6d98436e381f04811038adda92e7e1a3f0fea85e13e6f3",
+      "preserve_on_uninstall": false,
+      "role": "entry"
+    },
+    {
+      "path": "INSTALL.md",
+      "sha256": "f0bebe369fe97648840f99f19d2236ca78d2a21932b097200c76f41cc30a6e7e",
+      "preserve_on_uninstall": false,
+      "role": "template"
+    },
+    {
+      "path": "PROJECT_STATE.md",
+      "sha256": "d15cae31984149ca43ea18f29e1286affd2a468733c01260b2d220e455fa17c9",
+      "preserve_on_uninstall": false,
+      "role": "entry"
+    },
+    {
+      "path": "archive/retro.md",
+      "sha256": "29ac6f1a68ba0b780e2228abe00ea21b57133a04245834763768e828cbae962f",
+      "preserve_on_uninstall": true,
+      "role": "record"
+    },
+    {
+      "path": "docs/harness.md",
+      "sha256": "ce688779d767aaf058d2a082942b941fbccdb0f0a01d1044b598dd0756fce823",
+      "preserve_on_uninstall": false,
+      "role": "template"
+    },
+    {
+      "path": "gates/LG-gates.md",
+      "sha256": "b5d6d165a280e868a5c9c2d80e47ce94475c894c82e34f4984feae5ff5ec41d6",
+      "preserve_on_uninstall": false,
+      "role": "gate"
+    },
+    {
+      "path": "gates/approval-policy.json",
+      "sha256": "8521aba2408badaf7f8bc152e9dba0013e831ba7d69703ae1d6e495da98e64dd",
+      "preserve_on_uninstall": false,
+      "role": "gate"
+    },
+    {
+      "path": "openspec/changes/harness-bootstrap/proposal.md",
+      "sha256": "324cf1e0066423e606a6a64d1ca6ce5ef12899784d2ff2fe701cb83bb38c6587",
+      "preserve_on_uninstall": false,
+      "role": "spec"
+    },
+    {
+      "path": "records/latest.md",
+      "sha256": "3b97b3247d4fffc510cfdc481d6496c5aef397a02b1798385b44c0527dbb1b7e",
+      "preserve_on_uninstall": false,
+      "role": "record"
+    },
+    {
+      "path": "records/mr/0001-harness-loader.md",
+      "sha256": "f6faa18f8d2f735ccca1ca04c3d9d827e201ad653a859cbd6678b8945c45df28",
+      "preserve_on_uninstall": true,
+      "role": "record"
+    },
+    {
+      "path": "records/rollback/rollback-plan.md",
+      "sha256": "eb85e0825370adca61da5dc847695535f43ff11b8930209d969418d242e46b98",
+      "preserve_on_uninstall": false,
+      "role": "record"
+    },
+    {
+      "path": "review/verifier-report.md",
+      "sha256": "695380409b6f87a066428e7f5092d2a6962499003f74be15af822fc796554951",
+      "preserve_on_uninstall": false,
+      "role": "record"
+    },
+    {
+      "path": "scripts/harness_verify.py",
+      "sha256": "0a9ef6276a90ffc6d2cf829123d5e4f1d42e2ed3ab53c775f9c9fb56b5647a25",
+      "preserve_on_uninstall": false,
+      "role": "script"
+    },
+    {
+      "path": "scripts/verify.sh",
+      "sha256": "1e76f0f7f0f87d00a96823b09d50f931b7c4d9664652472bed4dc2010e7ee928",
+      "preserve_on_uninstall": false,
+      "role": "script"
+    },
+    {
+      "path": "skill/SKILL.md",
+      "sha256": "2bec5e6aa8978b44838a8fcc2ba0dd70f27ec8bf716e9b720662200f33bc557c",
+      "preserve_on_uninstall": false,
+      "role": "template"
+    },
+    {
+      "path": "subagents/code-quality-reviewer/input.md",
+      "sha256": "fb69b3e28358a7c236f70b65520696b60ae2b1041e9744d40c21279b3c2be88a",
+      "preserve_on_uninstall": false,
+      "role": "subagent"
+    },
+    {
+      "path": "subagents/code-quality-reviewer/output.md",
+      "sha256": "d660f26edf115ed2e756e05c15eb75f3a1e1494f5226374890e1deebc9d31419",
+      "preserve_on_uninstall": false,
+      "role": "subagent"
+    },
+    {
+      "path": "subagents/code-quality-reviewer/status.json",
+      "sha256": "4f0b48545907df68568a343ba935f1344c23ffb1f0f340b7d5f0a0d759c7c9cd",
+      "preserve_on_uninstall": false,
+      "role": "subagent"
+    },
+    {
+      "path": "subagents/controller/input.md",
+      "sha256": "75f366c90e7eaf7471747379c6efd395f76208fbcb82ee5b28dff65994a164f2",
+      "preserve_on_uninstall": false,
+      "role": "subagent"
+    },
+    {
+      "path": "subagents/controller/output.md",
+      "sha256": "276d2ebe01214c420c85e32eec2160cfeb7cb1d992c699a6569a47efd716e03f",
+      "preserve_on_uninstall": false,
+      "role": "subagent"
+    },
+    {
+      "path": "subagents/controller/status.json",
+      "sha256": "ce774d3c2086f55aeaf750b3b507b5f3ab4e8d2cf19ae8659c351b7a5edca167",
+      "preserve_on_uninstall": false,
+      "role": "subagent"
+    },
+    {
+      "path": "subagents/final-verifier/input.md",
+      "sha256": "dbe5e497f77610f8446899d79a6b01eeed06faaf63088c64735bf1c601b1d11c",
+      "preserve_on_uninstall": false,
+      "role": "subagent"
+    },
+    {
+      "path": "subagents/final-verifier/output.md",
+      "sha256": "5133f32202e851b9bb052018729a7b0a5a3c69731d46461a32a51b2323b9dd05",
+      "preserve_on_uninstall": false,
+      "role": "subagent"
+    },
+    {
+      "path": "subagents/final-verifier/status.json",
+      "sha256": "8a2f6adaa673d5ef2cb7383bb897c6101899cd8e4cac43ee17062a8f5496d4eb",
+      "preserve_on_uninstall": false,
+      "role": "subagent"
+    },
+    {
+      "path": "subagents/manifest.md",
+      "sha256": "20a23c446338c4c0d6825f722ec0575c977b46c436be020b6b92f26cd0ada857",
+      "preserve_on_uninstall": false,
+      "role": "subagent"
+    },
+    {
+      "path": "subagents/spec-reviewer/input.md",
+      "sha256": "f7bfda54ee93b9ae10cca3f46c48d9889fa37851c66e9a955224d8cc7c6ebef5",
+      "preserve_on_uninstall": false,
+      "role": "subagent"
+    },
+    {
+      "path": "subagents/spec-reviewer/output.md",
+      "sha256": "fd0c50a46434bf7b006a408747ae61cdc7fd81eb60820e2612a3bd9aac6fa784",
+      "preserve_on_uninstall": false,
+      "role": "subagent"
+    },
+    {
+      "path": "subagents/spec-reviewer/status.json",
+      "sha256": "a645a0145bea079acfb19193b39c777f720edbbe8499954d27c9592fd7c40c21",
+      "preserve_on_uninstall": false,
+      "role": "subagent"
+    },
+    {
+      "path": "subagents/worker-implementation/input.md",
+      "sha256": "19979b2a9b9a2a136e2ba92c9f95c11976d14af6f904e1acdec84bcb6230b690",
+      "preserve_on_uninstall": false,
+      "role": "subagent"
+    },
+    {
+      "path": "subagents/worker-implementation/output.md",
+      "sha256": "095247ad8341ee3ddcf05cefd7b733318a65ac428ca14b86b47c1e9822a18920",
+      "preserve_on_uninstall": false,
+      "role": "subagent"
+    },
+    {
+      "path": "subagents/worker-implementation/status.json",
+      "sha256": "ad7c7f64c19c129379dd7773bec8af952aed33d6ed9630696ef199c86f7ce10c",
+      "preserve_on_uninstall": false,
+      "role": "subagent"
+    },
+    {
+      "path": "templates/issue-template.md",
+      "sha256": "a42bfab2a2c73cbbfbcd90af7a275f4fefd7a11a3d9756cbee0d3c54619df558",
+      "preserve_on_uninstall": false,
+      "role": "template"
+    }
+  ]
+}

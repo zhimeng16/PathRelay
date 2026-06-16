@@ -1,0 +1,10 @@
+{
+  "version": "bad-hash",
+  "files": [
+    {
+      "path": "HARNESS_INDEX.md",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "preserve_on_uninstall": false
+    }
+  ]
+}

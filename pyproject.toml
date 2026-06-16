@@ -1,0 +1,8 @@
+[project]
+name = "PathRelay"
+version = "0.1.0"
+description = "Distribution package for PathRelay"
+requires-python = ">=3.11"
+
+[tool.PathRelay]
+official_layer = "PathRelay"

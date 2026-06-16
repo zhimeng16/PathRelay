@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "loader",
+    "package_version",
+    "managed_files",
+    "unresolved_conflicts",
+    "generated_files"
+  ],
+  "additionalProperties": true,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "enum": [
+        "installed-manifest-v1",
+        "real-loader-v1"
+      ]
+    },
+    "loader": {
+      "type": "string"
+    },
+    "package": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "package_version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "managed_files": {
+      "type": "object"
+    },
+    "unresolved_conflicts": {
+      "type": "object"
+    },
+    "generated_files": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

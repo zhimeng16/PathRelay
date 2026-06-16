@@ -1,0 +1,21 @@
+{
+  "role_id": "code-quality-reviewer",
+  "run_id": "template",
+  "status": "template-ready",
+  "input_path": "subagents/code-quality-reviewer/input.md",
+  "output_path": "subagents/code-quality-reviewer/output.md",
+  "owned_paths": [],
+  "dependencies": [
+    "HARNESS_INDEX.md",
+    "PROJECT_STATE.md"
+  ],
+  "acceptance": [
+    "write output.md",
+    "update status.json",
+    "link evidence paths"
+  ],
+  "evidence_paths": [],
+  "verification": "pending first project run",
+  "blockers": [],
+  "next_action": "populate input for first project-specific task"
+}

@@ -1,0 +1,24 @@
+{
+  "status": "pass",
+  "tmp": "/tmp/pathrelay-smoke.f41rjs",
+  "checks": [
+    "install-legacy",
+    "verify-legacy",
+    "repeat-install",
+    "git-rollback",
+    "legacy-to-current",
+    "sync-conflict",
+    "resolve",
+    "verify-current",
+    "update-compatible",
+    "update-breaking-block",
+    "entry-structure",
+    "tamper-block",
+    "missing-hash-block",
+    "identity-mismatch-block",
+    "outside-boundary-block",
+    "bad-path-block",
+    "bad-hash-block",
+    "uninstall-business-verify"
+  ]
+}

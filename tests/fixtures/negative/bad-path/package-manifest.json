@@ -1,0 +1,10 @@
+{
+  "version": "bad-path",
+  "files": [
+    {
+      "path": "../escape.md",
+      "sha256": "93d868f3b59590f611d7646894ce8def1cea5ad63a9af0d9ccc56e9bc6968c11",
+      "preserve_on_uninstall": false
+    }
+  ]
+}

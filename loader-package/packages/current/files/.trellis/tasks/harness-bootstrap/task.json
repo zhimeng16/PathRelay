@@ -1,0 +1,7 @@
+{
+  "task_id": "harness-bootstrap",
+  "status": "active",
+  "goal": "Run the first issue/spec/task/verify/review/archive cycle after harness loading.",
+  "owner": "controller",
+  "next_action": "Create first issue and dispatch worker-implementation."
+}

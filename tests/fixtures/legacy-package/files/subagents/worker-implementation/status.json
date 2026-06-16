@@ -1,0 +1,21 @@
+{
+  "role_id": "worker-implementation",
+  "run_id": "template",
+  "status": "template-ready",
+  "input_path": "subagents/worker-implementation/input.md",
+  "output_path": "subagents/worker-implementation/output.md",
+  "owned_paths": [],
+  "dependencies": [
+    "HARNESS_INDEX.md",
+    "PROJECT_STATE.md"
+  ],
+  "acceptance": [
+    "write output.md",
+    "update status.json",
+    "link evidence paths"
+  ],
+  "evidence_paths": [],
+  "verification": "pending first project run",
+  "blockers": [],
+  "next_action": "populate input for first project-specific task"
+}
