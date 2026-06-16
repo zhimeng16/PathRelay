@@ -1,6 +1,6 @@
 {
   "status": "pass",
-  "tmp": "/tmp/pathrelay-smoke.f41rjs",
+  "tmp": "/tmp/pathrelay-smoke.53Awsv",
   "checks": [
     "install-legacy",
     "verify-legacy",

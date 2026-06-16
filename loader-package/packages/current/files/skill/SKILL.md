@@ -1,5 +1,5 @@
 ---
-name: PathRelay-project-entry
+name: pathrelay-project-entry
 description: Thin entry for a project that already loaded PathRelay. This skill only points to repo-local HARNESS_INDEX.md and PROJECT_STATE.md.
 ---
 

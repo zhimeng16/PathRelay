@@ -1,5 +1,5 @@
 ---
-name: PathRelay
+name: pathrelay
 description: 使用 PathRelay 正式装载包。只作为薄操作入口，不承载 Harness 正本。
 ---
 

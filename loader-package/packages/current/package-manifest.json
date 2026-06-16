@@ -131,7 +131,7 @@
     },
     {
       "path": "skill/SKILL.md",
-      "sha256": "2bec5e6aa8978b44838a8fcc2ba0dd70f27ec8bf716e9b720662200f33bc557c",
+      "sha256": "7e636821aab81f9ea995c8ccfdf0069212fd8d22a8cb05c6a89761949cfe7890",
       "preserve_on_uninstall": false,
       "role": "template"
     },
